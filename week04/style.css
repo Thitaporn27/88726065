@@ -129,3 +129,15 @@ body {
   from { transform: rotate(0deg); }
   to   { transform: rotate(360deg); }
 }
+/* ปุ่มติดต่อตามดีไซน์ Figma (Week 04) */
+.btn-contact {
+  width: 160px;              /* แทนด้วยค่า W จาก Figma */
+  height: 48px;              /* แทนด้วยค่า H จาก Figma */
+  background-color: #2c3e50; /* แทนด้วยสี Fill จาก Figma */
+  color: white;
+  border: none;
+  border-radius: 6px;        /* แทนด้วยค่า Corner radius จาก Figma */
+  padding: 12px 24px;        /* แทนด้วยค่า Padding: บน-ล่าง ซ้าย-ขวา */
+  font-size: 16px;           /* แทนด้วยขนาดตัวอักษรจาก Figma */
+  font-weight: 500;          /* แทนด้วยน้ำหนักตัวอักษรจาก Figma */
+}
